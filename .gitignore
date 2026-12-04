@@ -1,0 +1,4 @@
+gpg.db
+*.db-journal
+data/
+.DS_Store
